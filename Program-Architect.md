@@ -6,7 +6,7 @@
 
 
 **PA Interview Prep**
-Account Team - PA Lead, CSM, AE
-Products customer using, problem areas, business drivers
-Elevator Pitch
-Objection Handling
+1. Account Team - PA Lead, CSM, AE
+1. Products customer using, problem areas, business drivers
+1. Elevator Pitch
+1. Objection Handling
